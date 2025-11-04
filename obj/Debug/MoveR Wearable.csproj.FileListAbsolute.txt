@@ -1,0 +1,56 @@
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\MoveR Wearable.exe.config
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\MoveR Wearable.exe
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\MoveR Wearable.pdb
+E:\MaxisHealth\Software\App\MoveR Wearable\obj\Debug\MoveR Wearable.csproj.AssemblyReference.cache
+E:\MaxisHealth\Software\App\MoveR Wearable\obj\Debug\MoveR Wearable.csproj.SuggestedBindingRedirects.cache
+E:\MaxisHealth\Software\App\MoveR Wearable\obj\Debug\MoveR_Wearable.Properties.Resources.resources
+E:\MaxisHealth\Software\App\MoveR Wearable\obj\Debug\MoveR Wearable.csproj.GenerateResource.cache
+E:\MaxisHealth\Software\App\MoveR Wearable\obj\Debug\MoveR Wearable.csproj.CoreCompileInputs.cache
+E:\MaxisHealth\Software\App\MoveR Wearable\obj\Debug\MoveR Wearable.exe
+E:\MaxisHealth\Software\App\MoveR Wearable\obj\Debug\MoveR Wearable.pdb
+E:\MaxisHealth\Software\App\MoveR Wearable\obj\Debug\MoveR_Wearable.Form1.resources
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\libHarfBuzzSharp.dylib
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\x86\libHarfBuzzSharp.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\x64\libHarfBuzzSharp.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\arm64\libHarfBuzzSharp.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\libSkiaSharp.dylib
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\x86\libSkiaSharp.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\x64\libSkiaSharp.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\arm64\libSkiaSharp.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\x64\libHarfBuzzSharp.so
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\arm\libHarfBuzzSharp.so
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\arm64\libHarfBuzzSharp.so
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\musl-x64\libHarfBuzzSharp.so
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\x64\libSkiaSharp.so
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\arm\libSkiaSharp.so
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\arm64\libSkiaSharp.so
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\musl-x64\libSkiaSharp.so
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\HarfBuzzSharp.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\SkiaSharp.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\SkiaSharp.HarfBuzz.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\System.Buffers.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\System.Memory.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\System.Numerics.Vectors.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\System.ValueTuple.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\HarfBuzzSharp.pdb
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\HarfBuzzSharp.xml
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\SkiaSharp.pdb
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\SkiaSharp.xml
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\SkiaSharp.HarfBuzz.pdb
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\SkiaSharp.HarfBuzz.xml
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\System.Buffers.xml
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\System.Memory.xml
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\System.Numerics.Vectors.xml
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\System.ValueTuple.xml
+E:\MaxisHealth\Software\App\MoveR Wearable\obj\Debug\MoveR Wearable.csproj.CopyComplete
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\OxyPlot.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\OxyPlot.WindowsForms.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\OxyPlot.xml
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\OxyPlot.WindowsForms.xml
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\InTheHand.BluetoothLE.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\InTheHand.BluetoothLE.xml
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\InTheHand.Net.Bluetooth.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\Plugin.BLE.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Debug\Plugin.BLE.pdb

@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "dgSpecHash": "IyGZzO8i3OHm11qE50tCR8Nch++kVPJSKTS2wmj6sR6sasVfC9T23nv9wFTgfSUiLH4fN4vpreGneJCB26PfLQ==",
+  "success": true,
+  "projectFilePath": "E:\\MaxisHealth\\Software\\App\\MoveR Wearable\\MoveR Wearable.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\saber\\.nuget\\packages\\circularprogressbar\\2.8.0.16\\circularprogressbar.2.8.0.16.nupkg.sha512",
+    "C:\\Users\\saber\\.nuget\\packages\\inthehand.net.bluetooth\\4.1.44\\inthehand.net.bluetooth.4.1.44.nupkg.sha512",
+    "C:\\Users\\saber\\.nuget\\packages\\microsoft.netframework.referenceassemblies\\1.0.2\\microsoft.netframework.referenceassemblies.1.0.2.nupkg.sha512",
+    "C:\\Users\\saber\\.nuget\\packages\\microsoft.netframework.referenceassemblies.net472\\1.0.2\\microsoft.netframework.referenceassemblies.net472.1.0.2.nupkg.sha512",
+    "C:\\Users\\saber\\.nuget\\packages\\microsoft.web.webview2\\1.0.3240.44\\microsoft.web.webview2.1.0.3240.44.nupkg.sha512",
+    "C:\\Users\\saber\\.nuget\\packages\\newtonsoft.json\\13.0.4\\newtonsoft.json.13.0.4.nupkg.sha512",
+    "C:\\Users\\saber\\.nuget\\packages\\oxyplot.core\\2.2.0\\oxyplot.core.2.2.0.nupkg.sha512",
+    "C:\\Users\\saber\\.nuget\\packages\\oxyplot.windowsforms\\2.2.0\\oxyplot.windowsforms.2.2.0.nupkg.sha512",
+    "C:\\Users\\saber\\.nuget\\packages\\plugin.ble\\3.1.0\\plugin.ble.3.1.0.nupkg.sha512",
+    "C:\\Users\\saber\\.nuget\\packages\\winformanimation\\1.6.0.4\\winformanimation.1.6.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}

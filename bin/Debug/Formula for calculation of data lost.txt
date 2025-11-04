@@ -1,0 +1,1 @@
+=SUM(INDEX(A:A, 3):INDEX(A:A, MAX(IF(A:A<>"", ROW(A:A)))) - INDEX(A:A, 2):INDEX(A:A, MAX(IF(A:A<>"", ROW(A:A)))-1) - 1)

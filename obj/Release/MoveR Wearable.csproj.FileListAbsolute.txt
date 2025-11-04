@@ -1,0 +1,71 @@
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\runtimes\win-x86\native\WebView2Loader.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\runtimes\win-x64\native\WebView2Loader.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\runtimes\win-arm64\native\WebView2Loader.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\libHarfBuzzSharp.dylib
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\x86\libHarfBuzzSharp.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\x64\libHarfBuzzSharp.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\arm64\libHarfBuzzSharp.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\libSkiaSharp.dylib
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\x86\libSkiaSharp.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\x64\libSkiaSharp.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\arm64\libSkiaSharp.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\x64\libHarfBuzzSharp.so
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\arm\libHarfBuzzSharp.so
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\arm64\libHarfBuzzSharp.so
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\musl-x64\libHarfBuzzSharp.so
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\x64\libSkiaSharp.so
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\arm\libSkiaSharp.so
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\arm64\libSkiaSharp.so
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\musl-x64\libSkiaSharp.so
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\MoveR Wearable.exe.config
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\MoveR Wearable.exe
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\MoveR Wearable.pdb
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\CircularProgressBar.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\InTheHand.Net.Bluetooth.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\Microsoft.Web.WebView2.Core.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\Microsoft.Web.WebView2.WinForms.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\Microsoft.Web.WebView2.Wpf.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\Plugin.BLE.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\Plugin.BLE.pdb
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\WinFormAnimation.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\HarfBuzzSharp.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\InTheHand.BluetoothLE.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\OxyPlot.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\OxyPlot.WindowsForms.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\SkiaSharp.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\SkiaSharp.HarfBuzz.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\System.Buffers.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\System.Memory.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\System.Numerics.Vectors.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\System.Runtime.CompilerServices.Unsafe.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\System.ValueTuple.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\HarfBuzzSharp.pdb
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\HarfBuzzSharp.xml
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\InTheHand.BluetoothLE.xml
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\SkiaSharp.pdb
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\SkiaSharp.xml
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\SkiaSharp.HarfBuzz.pdb
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\SkiaSharp.HarfBuzz.xml
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\System.Buffers.xml
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\System.Memory.xml
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\System.Numerics.Vectors.xml
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\System.Runtime.CompilerServices.Unsafe.xml
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\System.ValueTuple.xml
+E:\MaxisHealth\Software\App\MoveR Wearable\obj\Release\MoveR Wearable.csproj.AssemblyReference.cache
+E:\MaxisHealth\Software\App\MoveR Wearable\obj\Release\MoveR Wearable.csproj.SuggestedBindingRedirects.cache
+E:\MaxisHealth\Software\App\MoveR Wearable\obj\Release\MoveR_Wearable.BLE_Analyser.resources
+E:\MaxisHealth\Software\App\MoveR Wearable\obj\Release\MoveR_Wearable.Communication.resources
+E:\MaxisHealth\Software\App\MoveR Wearable\obj\Release\MoveR_Wearable.Console.resources
+E:\MaxisHealth\Software\App\MoveR Wearable\obj\Release\MoveR_Wearable.Firmware.resources
+E:\MaxisHealth\Software\App\MoveR Wearable\obj\Release\MoveR_Wearable.Map.resources
+E:\MaxisHealth\Software\App\MoveR Wearable\obj\Release\MoveR_Wearable.Plot.resources
+E:\MaxisHealth\Software\App\MoveR Wearable\obj\Release\MoveR_Wearable.Properties.Resources.resources
+E:\MaxisHealth\Software\App\MoveR Wearable\obj\Release\MoveR Wearable.csproj.GenerateResource.cache
+E:\MaxisHealth\Software\App\MoveR Wearable\obj\Release\MoveR Wearable.csproj.CoreCompileInputs.cache
+E:\MaxisHealth\Software\App\MoveR Wearable\obj\Release\MoveR Wearable.csproj.CopyComplete
+E:\MaxisHealth\Software\App\MoveR Wearable\obj\Release\MoveR Wearable.exe
+E:\MaxisHealth\Software\App\MoveR Wearable\obj\Release\MoveR Wearable.pdb
+E:\MaxisHealth\Software\App\MoveR Wearable\obj\Release\MoveR_Wearable.Form1.resources
+E:\MaxisHealth\Software\App\MoveR Wearable\bin\Release\Newtonsoft.Json.dll
+E:\MaxisHealth\Software\App\MoveR Wearable\obj\Release\MoveR_Wearable.Manifest.resources
+E:\MaxisHealth\Software\App\MoveR Wearable\obj\Release\MoveR_Wearable.Add_Filter.resources
